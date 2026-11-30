@@ -55,11 +55,7 @@ ln -s "$PWD/skills/adr-writing" ~/.codex/skills/adr-writing
 | --- | --- |
 | [illustration](prompts/illustration/) | 画像生成のプロンプトに追加し、AI らしさを抑える |
 | [illustration-local-model](prompts/illustration-local-model/) | 画像生成のプロンプトに追加し、AI らしさを抑えたうえで、ローカルモデル風の今どきの絵柄にする |
-| [background-grainy-glow](prompts/background-grainy-glow/) | 場所・雰囲気・色を指定するプロンプトに追加し、ざらついた筆致で暗がりに光源が光る背景画にする |
 | [character-spiky-eerie](prompts/character-spiky-eerie/) | キャラクターの中身・ポーズ・背景を指定するプロンプトに追加し、強弱のある黒線と尖ったシルエットで、少し不気味なキャラクターにする |
-| [scrapbook-avatar](prompts/scrapbook-avatar/) | 中の人の写真とアバターの画像に添えて使い、アバターと中の人を1枚のスクラップブックのページにまとめる |
-| [dog-line-sticker](prompts/dog-line-sticker/) | 犬の写真に添えて使い、写真の犬をデフォルメしたゆるい手描きのLINEスタンプにする |
-| [comedy-flip](prompts/comedy-flip/) | 題材を書き替えて使い、芸人のフリップネタで客に見せる、手描きの線画に色をベタ塗りした一コマ漫画にする |
 | [style-keywords](prompts/style-keywords/) | 画像生成のプロンプトに足す絵柄の英語表現を、部品を組み合わせて作る |
 
 illustration を追加した場合の比較です。
@@ -67,6 +63,15 @@ illustration を追加した場合の比較です。
 | 追加なし | 追加あり |
 | --- | --- |
 | ![追加なしの動画サムネイル](prompts/illustration/examples/03-before.webp) | ![追加ありの動画サムネイル](prompts/illustration/examples/03-after.webp) |
+
+### その他
+
+| プロンプト | できること |
+| --- | --- |
+| [background-grainy-glow](prompts/misc/background-grainy-glow/) | 場所・雰囲気・色を指定するプロンプトに追加し、ざらついた筆致で暗がりに光源が光る背景画にする |
+| [scrapbook-avatar](prompts/misc/scrapbook-avatar/) | 中の人の写真とアバターの画像に添えて使い、アバターと中の人を1枚のスクラップブックのページにまとめる |
+| [dog-line-sticker](prompts/misc/dog-line-sticker/) | 犬の写真に添えて使い、写真の犬をデフォルメしたゆるい手描きのLINEスタンプにする |
+| [comedy-flip](prompts/misc/comedy-flip/) | 題材を書き替えて使い、芸人のフリップネタで客に見せる、手描きの線画に色をベタ塗りした一コマ漫画にする |
 
 ## ライセンス
 
