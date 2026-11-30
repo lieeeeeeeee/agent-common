@@ -1,0 +1,3 @@
+interface:
+  display_name: "One Line Drawing"
+  short_description: "添付画像から、一筆書きの線画・SVG・線が描かれていく BGM 付きの動画を作る"
