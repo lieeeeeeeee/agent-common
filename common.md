@@ -44,7 +44,7 @@
 
 ## 5. プロンプト
 
-5.1. プロンプトの作成・改善では goal-first-prompt-designer、画像生成のプロンプトでは image-prompt-designer を使う。
+5.1. プロンプトの作成・改善では goal-first-prompt-designer、画像生成のプロンプトでは image-prompt-designer を読み込んでから作る。
 
 5.2. 指示の効果が未検証なら、その旨と確認方法を示す。
 
