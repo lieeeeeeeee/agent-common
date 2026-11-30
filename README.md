@@ -9,7 +9,7 @@ Claude Code と Codex で使っている、日本語の Skill・規約・プロ�
 | [skills/](skills/) | Skill。1ディレクトリが1つの Skill |
 | [prompts/](prompts/) | 画像生成などに使うプロンプト |
 | [common.md](common.md) | 作者が全プロジェクトで使っている、AI 向けの規約 |
-| `*-principles.md` | 作業の種類ごとの原則。`common.md` から作業に応じて参照する |
+| [principles/](principles/) | 作業の種類ごとの原則。`common.md` から作業に応じて参照する |
 
 ## 導入
 

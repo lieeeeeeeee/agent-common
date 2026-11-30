@@ -2,7 +2,7 @@
 
 全プロジェクトの全作業に適用する規約だけを置く。プロジェクト固有の規約 (リポジトリ直下の `AGENTS.md` / `CLAUDE.md` ) と衝突した場合は、そちらを優先する。
 
-ゲームの仕様・UI・演出を設計・変更・レビューするときは、 `~/.config/agent-common/game-principles.md` を読む。ゲーム・アプリのUIを設計・実装・レビューするときは、 `~/.config/agent-common/ui-principles.md` を読む。発表資料を作成・変更・レビューするときは、 `~/.config/agent-common/presentation-principles.md` を読む。動画を構成・編集・レビューするときは、 `~/.config/agent-common/video-principles.md` を読む。
+ゲームの仕様・UI・演出を設計・変更・レビューするときは、 `~/.config/agent-common/principles/game.md` を読む。ゲーム・アプリのUIを設計・実装・レビューするときは、 `~/.config/agent-common/principles/ui.md` を読む。発表資料を作成・変更・レビューするときは、 `~/.config/agent-common/principles/presentation.md` を読む。動画を構成・編集・レビューするときは、 `~/.config/agent-common/principles/video.md` を読む。
 
 ## 0. 基本方針
 
@@ -61,7 +61,7 @@
 | 実体 | 適用範囲 | リンク元 |
 | --- | --- | --- |
 | `common.md` (本ファイル) | 全プロジェクト | `~/.claude/CLAUDE.md` / `~/.codex/AGENTS.md` |
-| `game-principles.md` | ゲームの仕様・UI・演出 | `SUMKIN/doc/game-principles.md` / `combo180/doc/game-principles.md` |
+| `principles/game.md` | ゲームの仕様・UI・演出 | `SUMKIN/doc/game-principles.md` / `combo180/doc/game-principles.md` |
 | `skills/<名前>/` | 全プロジェクト | `~/.claude/skills/<名前>` / `~/.codex/skills/<名前>` |
 
 7.2. リンク元が実ファイルに置き換わっていたら、中断して報告する。
