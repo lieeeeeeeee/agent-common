@@ -46,8 +46,6 @@
 
 4.5. リポジトリ直下の README は、概要と導入だけにする。
 
-4.6. 返答でローカルファイルを参照するときは、Markdown リンクにはしない。
-
 ## 5. プロンプト
 
 5.1. AI向けの指示文の作成・改善では goal-first-prompt-designer、画像生成のプロンプトでは image-prompt-designer を読み込んでから作る。
