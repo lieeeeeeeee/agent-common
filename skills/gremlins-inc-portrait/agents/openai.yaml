@@ -1,0 +1,3 @@
+interface:
+  display_name: "Gremlins Inc Portrait"
+  short_description: "グレムリンズインクの新キャラの特徴を考え、ChatGPT 用のプロンプトと参照画像を出す"
