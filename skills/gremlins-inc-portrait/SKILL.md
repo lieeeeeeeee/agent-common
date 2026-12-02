@@ -14,13 +14,13 @@ description: "Gremlins, Inc. (グレムリンズインク) に追加する新キ
 | ファイル | キャラカラー | 見た目 | 参照に使えるか |
 | --- | --- | --- | --- |
 | `blue-hat-sideburns.jpg` | 青 | 紺の帽子、黄色いもみあげ、紺の上着 | 使える |
-| `green-goggles.jpg` | 緑 | ゴーグルと望遠鏡の付いた帽子 | 使える |
-| `gray-wig-mortarboard.jpg` | 紺っぽい灰色 | 白い巻き毛のかつら、角帽、緑のレンズの丸眼鏡 | 使える |
+| `green-goggles.jpg` | 深緑 | ゴーグルと望遠鏡の付いた帽子 | 使える |
+| `gray-wig-mortarboard.jpg` | 灰色 | 白い巻き毛のかつら、角帽、緑のレンズの丸眼鏡 | 使える |
 | `olive-explorer.jpg` | オリーブ | ピスヘルメット、丸眼鏡、白い口ひげとあごひげ、黄土色のスカーフ | 使える |
 | `lime-helmet-bottles.jpg` | 黄緑 | 瓶の付いたヘルメット、担いだ武器 | 予備。手と武器が写る |
 | `red-bowler-closeup.jpg` | 赤 | 黒い山高帽、目の周りが黒い | 使わない。アップすぎて傾きが強い |
 | `cream-monocle.jpg` | クリーム | 白い帽子、モノクル、金の指輪 | 使わない。つばで顔が隠れる |
-| `purple-top-hat.jpg` | 紫 | 灰色のシルクハット、紫の上着、頬杖 | 使わない。顔がゆがむポーズ |
+| `purple-top-hat.jpg` | 赤紫 | 灰色のシルクハット、紫の上着、頬杖 | 使わない。顔がゆがむポーズ |
 | `charcoal-balaclava.jpg` | 濃い灰色 | 黒い覆面 | 使わない。顔が隠れる |
 | `brown-profile.jpg` | 茶 | 真横向き、金の眼鏡 | 使わない。真横向き |
 
