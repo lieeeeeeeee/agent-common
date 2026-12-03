@@ -1,9 +1,9 @@
 ---
-name: goal-first-prompt-designer
+name: prompt-writing
 description: "AI向けプロンプトを作成・改善する。"
 ---
 
-# Goal First Prompt Designer
+# AI向け指示文の作成・改善
 
 - ユーザーの発言から目的と要件を推定し、その場かぎりの具体を捨象して本質で書く。要件を満たす限り指示を削る。
 - 確認が必要な場合は、要点と質問だけを返す。
