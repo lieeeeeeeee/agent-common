@@ -37,7 +37,7 @@ description: "Gremlins, Inc. (グレムリンズインク) に追加する新キ
    - 職業や身分が、服装・表情・持ち物で分かる
    - 帽子・髪型・服・小物が、その職業や身分のヴィクトリア朝での定番
    - 原則として、職業や身分を表す物を1つ胸の前に持たせ、持つ手と持ち物全体を画面に収める
-   - ヴィクトリア朝の観相学を手がかりに、グレムリンらしさを保ったまま鼻・頬・あごなどの部位の形を誇張し、職業や性格を表す
+   - ヴィクトリア朝の観相学を手がかりに、グレムリンらしさを保ったまま鼻・頬などの部位の形を誇張し、職業や性格を表す。下あごの張り出しと尖ったあご先は共通とする
    - 腐敗した資本家らしい皮肉やずるさ
    - 頭部に帽子などを着け、その形・小物・顔のシルエットが既存キャラと重ならない
    - 色の指定がなければ、通常マップで同じ出発地点の既存キャラの色を使う。該当がなければ参照画像の表の「キャラカラー」列から1色を選ぶ。キャラカラーは服に使う
@@ -49,13 +49,14 @@ description: "Gremlins, Inc. (グレムリンズインク) に追加する新キ
 英語で書く。種族は参照画像に合わせ、構図と背景には下の指定を使う。持ち物がない場合は `Holding` の文を省く。
 
 ```
-new portrait in the same series as the attached images, <頭部>, <顔の部位の形>, <キャラカラーの服>, <表情>
+new portrait in the same series as the attached images, <頭部>, <鼻・頬などの形>, <キャラカラーの服>, <表情>
 
 Chest-up framing. Both arms visible.
 Holding <持ち物> at chest height, with the hand and the entire item in frame.
 PNG with a transparent background (alpha channel).
 
-Ivory skin. Subtle facial expression.
+Massively jutting lower jaw. Pointed chin. Ivory skin.
+Subtle facial expression.
 
 Rough draft, rough pen sketch. Thin linework, fine lines.
 Varied detail density.
@@ -70,7 +71,7 @@ No extraneous text, symbols or decorations. No additional props.
 ```
 
 - 特徴は、それを表す定着した服飾・美術の用語や色名で書く
-- 使用中のプロンプトの `Massively jutting lower jaw`、`Pointed chin`、`faint smirk` は、該当するキャラの顔や表情の指定に使う
+- 薄い笑みを浮かべるキャラの表情には `faint smirk` を使う
 - 「gremlin」や、参照画像の特徴を連想させる職業名は書かず、服装・持ち物で伝える
 
 ## 出力
