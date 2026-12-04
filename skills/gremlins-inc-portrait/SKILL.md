@@ -49,6 +49,22 @@ description: "Gremlins, Inc. (グレムリンズインク) に追加する新キ
 
 ```
 new portrait in the same series as the attached images, <頭部>, <顔の部位の形>, <首元・肩の服>, <表情>, <キャラカラー> background
+
+Headshot.
+
+Massively jutting lower jaw. Pointed chin. Ivory skin.
+Subtle facial expression, faint smirk.
+
+Rough draft, rough pen sketch. Thin linework, fine lines.
+Varied detail density.
+High contrast.
+Simplified details, minimal detail rendering, restrained detail, restrained rendering, simplified rendering
+
+Watercolor coloring. High color balance.
+
+No global color cast, no sepia color, no pale colors.
+No gloss, no photorealism.
+No extraneous text, symbols, props or decorations.
 ```
 
 - 特徴は、それを表す定着した服飾・美術の用語や色名で書く
