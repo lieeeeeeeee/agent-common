@@ -10,6 +10,7 @@
 | ゲーム・アプリのUIの設計・実装・変更・レビュー | `~/.config/agent-common/principles/ui.md` |
 | 発表資料の作成・変更・レビュー | `~/.config/agent-common/principles/presentation.md` |
 | 動画の構成・編集・変更・レビュー | `~/.config/agent-common/principles/video.md` |
+| 文書・第三者向けの文面の作成・改善 | `~/.config/agent-common/principles/writing.md` |
 | AI向けの指示文 (規約・Skill・プロンプト) の作成・改善 | `prompt-writing` Skill (画像生成は加えて `image-prompt-designer` Skill) |
 
 ## 0. 基本方針
@@ -65,18 +66,6 @@
 3.5. 結論をぼかす表現、なだめる定型句、不要な前置き・締めの挨拶は省く。
 
 3.6. Markdown リンクは使わない。
-
-### 他の人への返答
-
-3.7. 相手との関係と場面に合う言語・口調・形式で書く。
-
-### 一般文書・AI向け文書
-
-3.8. 例示を意図した範囲全体に当てはまる特徴の記述へ置き換える。
-
-3.9. リポジトリ直下の README には、概要と導入だけを書く。
-
-3.10. AI向けの指示文は、冒頭の表に従って該当する Skill を参照して書く。
 
 ## 4. 規約ファイル
 
