@@ -9,7 +9,7 @@
 - soft + painterly + digital painting → soft painterly digital painting
 - natural + slice-of-life + atmosphere → natural slice-of-life atmosphere
 
-画風の語に face を付けるときは `-style face` にする。
+顔と画風を組み合わせるときは、画風の語に `-style face` を続ける。
 
 ## 末尾の語
 
