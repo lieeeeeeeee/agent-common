@@ -2,7 +2,14 @@
 
 全プロジェクトの全作業に適用する規約だけを置く。 規約・定めの優先順は、プロジェクト固有の規約 (リポジトリ内の `AGENTS.md` / `CLAUDE.md` 等)、作業に適用する原則・Skill、本ファイルの順とする。
 
-ゲームの仕様・UI・演出を設計・変更・レビューするときは、 `~/.config/agent-common/principles/game.md` を読む。ゲーム・アプリのUIを設計・実装・レビューするときは、 `~/.config/agent-common/principles/ui.md` を読む。発表資料を作成・変更・レビューするときは、 `~/.config/agent-common/principles/presentation.md` を読む。動画を構成・編集・レビューするときは、 `~/.config/agent-common/principles/video.md` を読む。
+該当する作業では、着手前に次の原則・Skill を読む。
+
+| 対象作業 | 参照先 |
+| --- | --- |
+| ゲームの仕様・効果・UI・演出の設計・実装・変更・レビュー | `~/.config/agent-common/principles/game.md` |
+| ゲーム・アプリのUIの設計・実装・変更・レビュー | `~/.config/agent-common/principles/ui.md` |
+| 発表資料の作成・変更・レビュー | `~/.config/agent-common/principles/presentation.md` |
+| 動画の構成・編集・変更・レビュー | `~/.config/agent-common/principles/video.md` |
 
 ## 0. 基本方針
 
