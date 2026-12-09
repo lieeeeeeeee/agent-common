@@ -1,6 +1,6 @@
 # 共通規約
 
-全プロジェクトの全作業に適用する規約だけを置く。 規約・定めの優先順は、プロジェクト固有の規約 (リポジトリ内の `AGENTS.md` / `CLAUDE.md` 等)、作業に適用する原則・Skill、本ファイルの順とする。
+規約・定めの優先順は、プロジェクト固有の規約 (リポジトリ内の `AGENTS.md` / `CLAUDE.md` 等)、作業に適用する原則・Skill、本ファイルの順とする。
 
 該当する作業では、着手前に次の原則・Skill を読む。
 
@@ -68,12 +68,14 @@
 
 ## 5. 規約ファイル
 
-5.1. 規約の実体は `~/.config/agent-common/` にある。変更は表の実体に対して行う。
+5.1. 本ファイルには全プロジェクト共通の規約だけを置き、分野・作業固有の規約は `principles/` と `skills/` に分ける。
 
-| 実体 | 適用範囲 | リンク元 |
+5.2. 共通規約・原則・Skill の実体は `~/.config/agent-common/` 配下に置く。変更は実体に対して行う。
+
+| 実体 (`~/.config/agent-common/` 配下) | 適用範囲 | シンボリックリンク |
 | --- | --- | --- |
-| `common.md` (本ファイル) | 全プロジェクト | `~/.claude/CLAUDE.md` / `~/.codex/AGENTS.md` |
-| `principles/game.md` | ゲームの仕様・UI・演出 | `SUMKIN/doc/game-principles.md` / `combo180/doc/game-principles.md` |
-| `skills/<名前>/` | 全プロジェクト | `~/.claude/skills/<名前>` / `~/.codex/skills/<名前>` |
+| `common.md` | 全プロジェクトの全作業 | `~/.claude/CLAUDE.md` / `~/.codex/AGENTS.md` |
+| `principles/<分野>.md` | 対象分野の作業 | 各プロジェクト内の参照リンク (ある場合) |
+| `skills/<名前>/` | 該当する依頼 | `~/.claude/skills/<名前>` / `~/.codex/skills/<名前>` |
 
-5.2. リンク元が実ファイルに置き換わっていたら、中断して報告する。
+5.3. これらを参照・変更するとき、シンボリックリンクが通常ファイルに置き換わっていたら中断して報告する。
