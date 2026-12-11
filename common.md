@@ -10,6 +10,7 @@
 | ゲーム・アプリのUIの設計・実装・変更・レビュー | `~/.config/agent-common/principles/ui.md` |
 | 発表資料の作成・変更・レビュー | `~/.config/agent-common/principles/presentation.md` |
 | 動画の構成・編集・変更・レビュー | `~/.config/agent-common/principles/video.md` |
+| 作ったものを SNS で見せる投稿の企画・作成・レビュー | `~/.config/agent-common/principles/sns.md` |
 | 文書・第三者向けの文面の作成・改善 | `~/.config/agent-common/principles/writing.md` |
 | AI向けの指示文 (規約・Skill・プロンプト) の作成・改善 | `prompt-writing` Skill (画像生成は加えて `image-prompt-designer` Skill) |
 
