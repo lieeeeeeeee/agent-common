@@ -6,7 +6,7 @@
 
 | 対象作業 | 参照先 |
 | --- | --- |
-| ゲームの仕様・効果・UI・演出の設計・実装・変更・レビュー | `~/.config/agent-common/principles/game.md` |
+| ゲームの企画・設計・実装・試遊・改善・レビュー | `game-development` Skill |
 | ゲーム・アプリのUIの設計・実装・変更・レビュー | `~/.config/agent-common/principles/ui.md` |
 | 発表資料の作成・変更・レビュー | `~/.config/agent-common/principles/presentation.md` |
 | 動画の構成・編集・変更・レビュー | `~/.config/agent-common/principles/video.md` |

@@ -5,7 +5,7 @@ description: "仕様をもとに、ゲーム内の効果・能力・用語・ル
 
 # ゲームコンテンツの説明文
 
-[ゲームづくりの原則](../../principles/game.md) の「読んで分かる」を適用する。
+[読んで分かる説明](../game-development/references/wording.md) を適用する。
 
 ## 意味・数値・命名
 
